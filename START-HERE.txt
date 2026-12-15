@@ -1,0 +1,26 @@
+TRUST ISSUES
+MD Asif Sarder | University Politehnica of Bucharest
+
+WINDOWS x64
+1. Close the older Trust Issues launcher with Ctrl+C.
+2. Extract this ZIP into a new folder. Open the extracted folder in File Explorer.
+3. Double-click START-DEMO.cmd. Choose 2 for your paired ESP32 and select its
+   usual COM port. Choose 1 for the simulator and its virtual LED.
+4. Wait for ESP32 connected, then open Security lab from the dashboard menu.
+5. Turn on Show lab alerts on ESP32 RGB, then click Sensor anomaly.
+   From a score of 100, the first alert sets the score to 75 and targets cyan.
+6. Wait for the next verified readings. Click Check the signed USB ACK and
+   look for a cyan trust command marked completed with an ACK number.
+
+For the virtual light demo, select demo-node, click Cover light sensor and
+watch Relative light fall to about 10-20%. To see amber on the virtual LED,
+enable the Low light rule with a 30% threshold, then uncover and cover the
+sensor. See docs/GUIDE.md for the full check.
+
+Trust Issues uses the existing pairing and history under
+%LOCALAPPDATA%\TrustIssuesSignal. If upgrading directly from the earlier USB
+edition, the first default launch copies its pairing and history to that profile.
+Your paired board uses its current firmware, components and wiring.
+
+Read docs/GUIDE.md for the demo, exact build steps and checks.
+Read docs/WIRING.md or open docs/wiring-viewer.html for the wiring.

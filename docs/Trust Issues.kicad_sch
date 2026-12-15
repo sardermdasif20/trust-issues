@@ -1,0 +1,173 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid "836f9e52-e9aa-4c7f-8996-41299b9c2355")
+(paper "A4") (title_block (title "Trust Issues") (rev "1.0") (company "MD Asif Sarder | University Politehnica of Bucharest") (comment 1 "ESP32-S3 USB telemetry and integrity monitor"))
+(lib_symbols (symbol "TrustIssues:ESP32_S3_DevBoard" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 31.21 0) (effects (font (size 1.27 1.27)) )) (property "Value" "ESP32_S3_DevBoard" (at 0 -31.21 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "ESP32_S3_DevBoard_0_1" (rectangle (start -20.32 29.21) (end 20.32 -29.21) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "ESP32_S3_DevBoard_1_1" (pin power_out line (at 25.4 25.4 180) (length 5.08) (name "3V3" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin power_out line (at 25.4 20.32 180) (length 5.08) (name "5V" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin power_out line (at 25.4 15.24 180) (length 5.08) (name "GND" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))(pin bidirectional line (at 25.4 10.16 180) (length 5.08) (name "GPIO4" (effects (font (size 1.1 1.1)) )) (number "4" (effects (font (size 0.95 0.95)) )))(pin input line (at 25.4 5.08 180) (length 5.08) (name "GPIO5" (effects (font (size 1.1 1.1)) )) (number "5" (effects (font (size 0.95 0.95)) )))(pin input line (at 25.4 0.0 180) (length 5.08) (name "GPIO10" (effects (font (size 1.1 1.1)) )) (number "6" (effects (font (size 0.95 0.95)) )))(pin output line (at 25.4 -5.08 180) (length 5.08) (name "GPIO13" (effects (font (size 1.1 1.1)) )) (number "7" (effects (font (size 0.95 0.95)) )))(pin bidirectional line (at 25.4 -10.16 180) (length 5.08) (name "GPIO12" (effects (font (size 1.1 1.1)) )) (number "8" (effects (font (size 0.95 0.95)) )))(pin output line (at 25.4 -15.24 180) (length 5.08) (name "GPIO6" (effects (font (size 1.1 1.1)) )) (number "9" (effects (font (size 0.95 0.95)) )))(pin output line (at 25.4 -20.32 180) (length 5.08) (name "GPIO7" (effects (font (size 1.1 1.1)) )) (number "10" (effects (font (size 0.95 0.95)) )))(pin output line (at 25.4 -25.4 180) (length 5.08) (name "GPIO8" (effects (font (size 1.1 1.1)) )) (number "11" (effects (font (size 0.95 0.95)) )))))(symbol "TrustIssues:DHT11_Module" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 10.89 0) (effects (font (size 1.27 1.27)) )) (property "Value" "DHT11_Module" (at 0 -10.89 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "DHT11_Module_0_1" (rectangle (start -16.51 8.89) (end 16.51 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "DHT11_Module_1_1" (pin bidirectional line (at -21.59 5.08 0) (length 5.08) (name "S" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 0.0 0) (length 5.08) (name "3V3" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))))(symbol "TrustIssues:Light_Module" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 13.43 0) (effects (font (size 1.27 1.27)) )) (property "Value" "Light_Module" (at 0 -13.43 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "Light_Module_0_1" (rectangle (start -16.51 11.43) (end 16.51 -11.43) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "Light_Module_1_1" (pin output line (at -21.59 7.62 0) (length 5.08) (name "AO" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin output line (at -21.59 2.54 0) (length 5.08) (name "DO" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 -2.54 0) (length 5.08) (name "3V3" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 -7.62 0) (length 5.08) (name "GND" (effects (font (size 1.1 1.1)) )) (number "4" (effects (font (size 0.95 0.95)) )))))(symbol "TrustIssues:HC_SR501" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 10.89 0) (effects (font (size 1.27 1.27)) )) (property "Value" "HC_SR501" (at 0 -10.89 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "HC_SR501_0_1" (rectangle (start -16.51 8.89) (end 16.51 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "HC_SR501_1_1" (pin power_in line (at -21.59 5.08 0) (length 5.08) (name "USB_5V" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin output line (at -21.59 0.0 0) (length 5.08) (name "OUT" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 -5.08 0) (length 5.08) (name "GND" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))))(symbol "TrustIssues:OLED_Module" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 13.43 0) (effects (font (size 1.27 1.27)) )) (property "Value" "OLED_Module" (at 0 -13.43 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "OLED_Module_0_1" (rectangle (start -16.51 11.43) (end 16.51 -11.43) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "OLED_Module_1_1" (pin power_in line (at -21.59 7.62 0) (length 5.08) (name "GND" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin power_in line (at -21.59 2.54 0) (length 5.08) (name "3V3" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin input line (at -21.59 -2.54 0) (length 5.08) (name "SCL" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))(pin bidirectional line (at -21.59 -7.62 0) (length 5.08) (name "SDA" (effects (font (size 1.1 1.1)) )) (number "4" (effects (font (size 0.95 0.95)) )))))(symbol "TrustIssues:RGB_Common_Anode" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 13.43 0) (effects (font (size 1.27 1.27)) )) (property "Value" "RGB_Common_Anode" (at 0 -13.43 0) (effects (font (size 1.27 1.27)) ))
+        (symbol "RGB_Common_Anode_0_1" (rectangle (start -15.24 11.43) (end 15.24 -11.43) (stroke (width 0.254) (type default)) (fill (type background))))
+        (symbol "RGB_Common_Anode_1_1" (pin passive line (at -20.32 7.62 0) (length 5.08) (name "R (K)" (effects (font (size 1.1 1.1)) )) (number "1" (effects (font (size 0.95 0.95)) )))(pin passive line (at -20.32 2.54 0) (length 5.08) (name "COM (A)" (effects (font (size 1.1 1.1)) )) (number "2" (effects (font (size 0.95 0.95)) )))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "G (K)" (effects (font (size 1.1 1.1)) )) (number "3" (effects (font (size 0.95 0.95)) )))(pin passive line (at -20.32 -7.62 0) (length 5.08) (name "B (K)" (effects (font (size 1.1 1.1)) )) (number "4" (effects (font (size 0.95 0.95)) )))))(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(text "CONTROLLER AND POWER" (at 27.94 20.32 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid "7e400419-d3fa-4e56-8944-4fbea3b6ab22"))(text "SENSOR MODULES" (at 121.92 20.32 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid "6ab165c9-fddd-4ddd-bc53-2bb1ca05e9f3"))(text "DISPLAY AND STATUS" (at 215.9 20.32 0) (effects (font (size 2.2 2.2)) (justify left)) (uuid "e648b9c8-1271-422e-b391-2f3686f834b3"))(symbol (lib_id "TrustIssues:ESP32_S3_DevBoard") (at 50.8 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "919ee00f-ef29-4ac7-8090-c7c19097c669")
+      (property "Reference" "U1" (at 50.8 49.34 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "ESP32-S3 N16R8 Dev Board" (at 50.8 51.74 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "U1") (unit 1)))))(wire (pts (xy 76.2 57.15) (xy 96.52 57.15)) (stroke (width 0) (type default)) (uuid "0aa076bc-4e95-4350-907e-b1682c9cf6e6"))(label "3V3" (at 96.52 57.15 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "c431d401-84a9-4962-a815-463f214065c9"))(wire (pts (xy 76.2 62.23) (xy 96.52 62.23)) (stroke (width 0) (type default)) (uuid "198f9fda-974f-4768-9200-e508effa9447"))(label "USB_5V" (at 96.52 62.23 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "8058fc84-abeb-4e6e-a7e9-c426e9fbb06d"))(wire (pts (xy 76.2 67.31) (xy 96.52 67.31)) (stroke (width 0) (type default)) (uuid "4abc7e8d-eb0e-4e53-8bf9-e01fa757388b"))(label "GND" (at 96.52 67.31 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "d27801d0-fb8e-42f0-a1ed-525339ecd014"))(wire (pts (xy 76.2 72.39) (xy 96.52 72.39)) (stroke (width 0) (type default)) (uuid "ee94c0d7-34bc-41ca-9adc-bf536fedf58e"))(label "GPIO4" (at 96.52 72.39 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "cd747c88-a0f4-4d03-8d42-1a9a4657a556"))(wire (pts (xy 76.2 77.47) (xy 96.52 77.47)) (stroke (width 0) (type default)) (uuid "fda62c5d-0867-4acc-b0e2-34dd00f39564"))(label "GPIO5" (at 96.52 77.47 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "75d67598-2f4c-495a-8660-d6bab4eecff8"))(wire (pts (xy 76.2 82.55) (xy 96.52 82.55)) (stroke (width 0) (type default)) (uuid "fd229c20-a93e-40f7-ba9b-ad1765eb2a48"))(label "GPIO10" (at 96.52 82.55 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "944f45d5-9043-47e0-ae01-2e433e2663ff"))(wire (pts (xy 76.2 87.63) (xy 96.52 87.63)) (stroke (width 0) (type default)) (uuid "3559e3a2-1391-4287-9aaa-ca295961076a"))(label "GPIO13" (at 96.52 87.63 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "2ba75c39-483b-4568-80fd-df017100f849"))(wire (pts (xy 76.2 92.71) (xy 96.52 92.71)) (stroke (width 0) (type default)) (uuid "767d3962-1594-4aa9-b092-67943a6437c3"))(label "GPIO12" (at 96.52 92.71 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "b826f7d9-990b-413b-87b2-6b432e2ce80b"))(wire (pts (xy 76.2 97.79) (xy 96.52 97.79)) (stroke (width 0) (type default)) (uuid "81abea3b-a9b1-42d2-806f-36b3dde45c31"))(label "GPIO6" (at 96.52 97.79 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "30045e2d-b125-458e-99a6-9e6d1c8a583a"))(wire (pts (xy 76.2 102.87) (xy 96.52 102.87)) (stroke (width 0) (type default)) (uuid "7a279c7b-5e43-4a80-8277-2ac3aa940f70"))(label "GPIO7" (at 96.52 102.87 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "8102f86b-ec8d-4e46-ae7f-13cbc32c14f4"))(wire (pts (xy 76.2 107.95) (xy 96.52 107.95)) (stroke (width 0) (type default)) (uuid "6fd6fab4-0992-47e0-97fe-15be467683f1"))(label "GPIO8" (at 96.52 107.95 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "851614c0-d969-4bf8-9315-847887a35439"))(symbol (lib_id "TrustIssues:DHT11_Module") (at 147.32 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e2e0714f-438a-431f-be0a-f017c7e42504")
+      (property "Reference" "U2" (at 147.32 31.56 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "DHT11 / 3-pin module" (at 147.32 33.96 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "U2") (unit 1)))))(wire (pts (xy 125.73 39.37) (xy 105.41 39.37)) (stroke (width 0) (type default)) (uuid "e943b4ea-32f1-48b1-817b-d057cf2747c7"))(label "GPIO4" (at 105.41 39.37 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "ef650543-7417-4cda-a642-85f682333718"))(wire (pts (xy 125.73 44.45) (xy 105.41 44.45)) (stroke (width 0) (type default)) (uuid "cc5ee5f3-e67e-4694-8ac8-40f67a69492d"))(label "3V3" (at 105.41 44.45 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "81fdc9d0-6e71-4ada-b92a-1e0f7a4c482c"))(wire (pts (xy 125.73 49.53) (xy 105.41 49.53)) (stroke (width 0) (type default)) (uuid "8ac420d0-ec8b-48bc-9ba8-991193dc11bd"))(label "GND" (at 105.41 49.53 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "0f26ef24-3f04-4259-875a-e4495361929a"))(symbol (lib_id "TrustIssues:Light_Module") (at 147.32 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "8fbbf153-cc9c-42f2-be3e-92c8e36de0cd")
+      (property "Reference" "U3" (at 147.32 67.12 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "Photoresistor / AO + DO" (at 147.32 69.52 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "U3") (unit 1)))))(wire (pts (xy 125.73 74.93) (xy 105.41 74.93)) (stroke (width 0) (type default)) (uuid "526a2017-295c-4bb5-a25b-27c71fbe1ab6"))(label "GPIO5" (at 105.41 74.93 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "cbbcca95-5bf3-4ac8-b9f1-2968ff2bb798"))(no_connect (at 125.73 80.01) (uuid "ee1e60a2-9126-4300-9483-b36a93fda2d6"))(wire (pts (xy 125.73 85.09) (xy 105.41 85.09)) (stroke (width 0) (type default)) (uuid "6b207316-e09f-4a4d-a435-5033d7d9c496"))(label "3V3" (at 105.41 85.09 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "5f56bdf1-a078-403e-8399-148c25f888bf"))(wire (pts (xy 125.73 90.17) (xy 105.41 90.17)) (stroke (width 0) (type default)) (uuid "d6b90daa-0c3b-477e-8499-374fbeee7110"))(label "GND" (at 105.41 90.17 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "3fa96f69-c146-4cb6-8974-c9b09179484a"))(symbol (lib_id "TrustIssues:HC_SR501") (at 147.32 125.73 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "7803a633-0acd-46ad-917c-5ba4c86476fe")
+      (property "Reference" "U4" (at 147.32 112.84 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "HC-SR501 / PIR" (at 147.32 115.24 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "U4") (unit 1)))))(wire (pts (xy 125.73 120.65) (xy 105.41 120.65)) (stroke (width 0) (type default)) (uuid "978a39bd-4f5c-43ce-965d-d38c89c6f481"))(label "USB_5V" (at 105.41 120.65 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "661ec611-cec2-4d85-acd2-d3b87321c31e"))(wire (pts (xy 125.73 125.73) (xy 105.41 125.73)) (stroke (width 0) (type default)) (uuid "3e70a9e5-0dc7-46b2-956b-448f2e9267cd"))(label "GPIO10" (at 105.41 125.73 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "4d6c62c2-34f7-49b9-9cfb-47845143613d"))(wire (pts (xy 125.73 130.81) (xy 105.41 130.81)) (stroke (width 0) (type default)) (uuid "27db6ed6-30f3-484c-85cd-44b20beafcf2"))(label "GND" (at 105.41 130.81 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "c6089c72-3514-4e3e-a097-b5ebc0855859"))(symbol (lib_id "TrustIssues:OLED_Module") (at 242.57 48.26 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f804c741-da2e-44a3-b12b-e57ffff69485")
+      (property "Reference" "U5" (at 242.57 32.83 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "SSD1306 / I2C OLED" (at 242.57 35.23 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "U5") (unit 1)))))(wire (pts (xy 220.98 40.64) (xy 200.66 40.64)) (stroke (width 0) (type default)) (uuid "e9f6b59a-7bc8-41ed-a01f-5387ac42e444"))(label "GND" (at 200.66 40.64 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "f5a3aadf-cc47-44bc-9e53-9d7258a06ada"))(wire (pts (xy 220.98 45.72) (xy 200.66 45.72)) (stroke (width 0) (type default)) (uuid "4876eb2c-8806-4477-bb33-cc3881eb478b"))(label "3V3" (at 200.66 45.72 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "e7599cd2-50cc-4a1b-aaad-e0208a9f93ae"))(wire (pts (xy 220.98 50.8) (xy 200.66 50.8)) (stroke (width 0) (type default)) (uuid "e307ed37-be9e-41f6-b436-e40b9105fcc3"))(label "GPIO13" (at 200.66 50.8 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "789907cc-b755-40af-abab-431f6e8b64b1"))(wire (pts (xy 220.98 55.88) (xy 200.66 55.88)) (stroke (width 0) (type default)) (uuid "3e631f15-6eb3-4fa7-856d-108741428a39"))(label "GPIO12" (at 200.66 55.88 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "c26a5fd6-18c6-49fe-9b64-2a09937489c7"))(symbol (lib_id "TrustIssues:RGB_Common_Anode") (at 251.46 119.38 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "da523c6b-ae7f-4787-b071-1c33bf706a7b")
+      (property "Reference" "D1" (at 251.46 103.95 0) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "RGB LED / common anode" (at 251.46 106.35 0) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "D1") (unit 1)))))(wire (pts (xy 231.14 116.84) (xy 210.82 116.84)) (stroke (width 0) (type default)) (uuid "e33d6e67-0776-4db9-baeb-ea84c3694e69"))(label "3V3" (at 210.82 116.84 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "a1a8ee78-0366-4e49-b596-4423f32783f1"))(symbol (lib_id "Device:R") (at 209.55 111.76 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d6484b59-928c-4b20-92b0-6cde85eafab9")
+      (property "Reference" "R1" (at 203.2 109.728 90) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "220 Ω" (at 215.9 109.728 90) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "R1") (unit 1)))))(wire (pts (xy 187.96 111.76) (xy 205.74 111.76)) (stroke (width 0) (type default)) (uuid "66ad96bf-3443-4343-9c27-922f8248fd9b"))(label "GPIO6" (at 187.96 111.76 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "012a5a94-97cf-4197-beee-7eda44657945"))(wire (pts (xy 213.36 111.76) (xy 231.14 111.76)) (stroke (width 0) (type default)) (uuid "40754bad-0e69-4ce2-bd5d-fecf0c1e8c7a"))(symbol (lib_id "Device:R") (at 209.55 121.92 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "22ef4f63-975c-4311-9705-2b53d63a796d")
+      (property "Reference" "R2" (at 203.2 119.888 90) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "220 Ω" (at 215.9 119.888 90) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "R2") (unit 1)))))(wire (pts (xy 187.96 121.92) (xy 205.74 121.92)) (stroke (width 0) (type default)) (uuid "78c66dc0-5970-46e2-a8a9-3dc34b22fc24"))(label "GPIO7" (at 187.96 121.92 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "23e1eec1-1c2e-4e13-b3c4-6b49e4106680"))(wire (pts (xy 213.36 121.92) (xy 231.14 121.92)) (stroke (width 0) (type default)) (uuid "717edf6d-4a8e-4d09-a5c9-b5f150fd2042"))(symbol (lib_id "Device:R") (at 209.55 127.0 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3f42db81-ba02-4480-a8f8-38b80ef9a2f3")
+      (property "Reference" "R3" (at 203.2 124.968 90) (effects (font (size 1.27 1.27)) ))
+      (property "Value" "220 Ω" (at 215.9 124.968 90) (effects (font (size 1.27 1.27)) ))
+      (instances (project "Trust Issues" (path "/836f9e52-e9aa-4c7f-8996-41299b9c2355" (reference "R3") (unit 1)))))(wire (pts (xy 187.96 127.0) (xy 205.74 127.0)) (stroke (width 0) (type default)) (uuid "63cdbb25-9579-4720-9aac-ad36cf7aa43c"))(label "GPIO8" (at 187.96 127.0 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "13f54126-1e83-4555-b2ce-29c5c730f2d7"))(wire (pts (xy 213.36 127.0) (xy 231.14 127.0)) (stroke (width 0) (type default)) (uuid "2319b5b3-2b65-4ff2-9eba-27392b50efc2"))(text "Native USB: host data and board supply." (at 27.94 128.27 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "d1a9781a-41c9-45ba-bd56-da7ffa545514"))(text "GPIO labels are board silkscreen names." (at 27.94 133.35 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "aa56560f-671d-4157-bdc0-02b3eeb7bf5c"))(text "All GND labels share one return." (at 27.94 138.43 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "01c70d2f-0e4f-480e-9ebb-ccc8a95ed926"))(text "USB_5V feeds PIR only. Keep separate from 3V3." (at 27.94 143.51 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "0cfe97bb-9ec4-4e57-af83-e041f384d84b"))(text "Verify PIR OUT high is at most 3.3 V" (at 114.3 139.7 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "9fb1140e-d2d2-4a9a-a308-fa0a18bf36ac"))(text "before connecting GPIO10." (at 114.3 144.78 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "32f9f082-ce25-4fa0-836e-4cb83185dddc"))(text "COM to 3V3 for the verified common-anode LED." (at 203.2 143.51 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "fb2eb827-47d2-4422-af93-68f03432d5a2"))(text "Set common-anode polarity in USB setup." (at 203.2 148.59 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "26128ada-ac4b-4544-8a25-3c68a382a1a0"))(text "OLED header: GND, VCC, SCL, SDA." (at 213.36 69.85 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "971c7812-c8af-475c-9cf2-747ecd91db88"))(text "Expected address: 0x3C or 0x3D." (at 213.36 74.93 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "3f624c4b-aaef-40ee-b297-5cf33a20245d"))(text "DHT11 grille forward: S, 3V3, GND." (at 114.3 62.23 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "e82edb0c-494e-403f-9ab0-403ff6a34bc2"))(text "DO deliberately left open." (at 114.3 102.87 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "86c4e7c1-436a-4354-a006-2a10ffd9a5b2"))
+)
